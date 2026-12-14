@@ -7,6 +7,13 @@ library, deterministic, no network.
 
 import os
 
+# Hook structure: the invented compound name ("Fridgegallery") promises a
+# formal art opening, then three doable beats cash that promise in at home --
+# tape the doodle up, applaud it, toast it. The 17 seconds is deliberately
+# odd and precise: long enough to feel ceremonial, short enough that anyone
+# will actually stand there clapping, and specific enough to be funny where
+# a round "a minute" would read as filler. It ends on the tap-water-as-
+# gallery-wine twist with no moral or explanation after the punchline.
 ENTRY = (
     "Fridgegallery Opening: tape your wobbliest doodle to the fridge, "
     "applaud it for 17 seconds, toast it with tap water like gallery wine."
